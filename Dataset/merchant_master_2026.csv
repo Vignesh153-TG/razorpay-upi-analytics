@@ -1,0 +1,121 @@
+﻿merchant_id,merchant_name,business_category,city,onboard_date,risk_tier,settlement_cycle,merchant_status,bank_partner,expected_daily_volume_inr
+MRCH00001,Merchant_001,Grocery,Chennai,2024-04-01,Low,T+1,Active,ICICI Bank,1277900
+MRCH00002,Merchant_002,Food & Beverage,Bengaluru,2024-05-15,Low,T+0,Active,SBI,1761465
+MRCH00003,Merchant_003,Electronics,Mumbai,2024-11-09,Medium,T+1,Active,SBI,582130
+MRCH00004,Merchant_004,Fashion,Hyderabad,2023-03-06,Medium,T+1,Active,Axis Bank,1736856
+MRCH00005,Merchant_005,Healthcare,Pune,2023-05-13,Low,T+1,Active,Kotak Mahindra Bank,2003063
+MRCH00006,Merchant_006,Education,Delhi,2025-11-21,Low,T+1,Active,ICICI Bank,1888082
+MRCH00007,Merchant_007,Travel,Kolkata,2026-04-01,Low,T+0,Active,ICICI Bank,1857613
+MRCH00008,Merchant_008,Utilities,Coimbatore,2025-11-26,Low,T+1,Active,ICICI Bank,1065961
+MRCH00009,Merchant_009,Beauty,Ahmedabad,2024-07-16,Low,T+1,Active,HDFC Bank,2364952
+MRCH00010,Merchant_010,Home & Living,Jaipur,2023-01-03,Low,T+1,Active,SBI,457435
+MRCH00011,Merchant_011,Grocery,Chennai,2025-03-06,Medium,T+1,Active,SBI,448236
+MRCH00012,Merchant_012,Food & Beverage,Bengaluru,2023-06-06,Low,T+1,Active,Kotak Mahindra Bank,2372803
+MRCH00013,Merchant_013,Electronics,Mumbai,2024-11-15,Low,T+0,Active,Kotak Mahindra Bank,1887399
+MRCH00014,Merchant_014,Fashion,Hyderabad,2024-11-09,Low,T+1,Active,SBI,1361368
+MRCH00015,Merchant_015,Healthcare,Pune,2025-12-19,Low,T+1,Active,Axis Bank,1099760
+MRCH00016,Merchant_016,Education,Delhi,2026-05-16,Low,T+1,Active,Kotak Mahindra Bank,199956
+MRCH00017,Merchant_017,Travel,Kolkata,2025-09-18,Low,T+1,Active,Kotak Mahindra Bank,1032458
+MRCH00018,Merchant_018,Utilities,Coimbatore,2026-01-09,Low,T+1,Active,SBI,1797514
+MRCH00019,Merchant_019,Beauty,Ahmedabad,2026-03-25,Low,T+1,Active,Axis Bank,1789088
+MRCH00020,Merchant_020,Home & Living,Jaipur,2024-08-04,Medium,T+1,Active,ICICI Bank,328278
+MRCH00021,Merchant_021,Grocery,Chennai,2025-11-10,Low,T+1,Active,SBI,2394551
+MRCH00022,Merchant_022,Food & Beverage,Bengaluru,2023-11-28,Medium,T+0,Active,HDFC Bank,966582
+MRCH00023,Merchant_023,Electronics,Mumbai,2024-07-02,Low,T+1,Active,Kotak Mahindra Bank,1702623
+MRCH00024,Merchant_024,Fashion,Hyderabad,2024-01-07,Medium,T+1,Active,Axis Bank,2368806
+MRCH00025,Merchant_025,Healthcare,Pune,2024-04-02,Low,T+1,Active,Axis Bank,2067103
+MRCH00026,Merchant_026,Education,Delhi,2024-02-13,Low,T+0,Active,HDFC Bank,2414057
+MRCH00027,Merchant_027,Travel,Kolkata,2023-04-26,Medium,T+0,Under Review,Kotak Mahindra Bank,1427890
+MRCH00028,Merchant_028,Utilities,Coimbatore,2023-02-26,Low,T+0,Active,ICICI Bank,296728
+MRCH00029,Merchant_029,Beauty,Ahmedabad,2024-10-12,Medium,T+1,Active,Axis Bank,2220137
+MRCH00030,Merchant_030,Home & Living,Jaipur,2026-02-13,Low,T+1,Active,Kotak Mahindra Bank,1148366
+MRCH00031,Merchant_031,Grocery,Chennai,2025-01-31,Low,T+1,Active,ICICI Bank,533402
+MRCH00032,Merchant_032,Food & Beverage,Bengaluru,2026-02-19,Low,T+1,Active,Kotak Mahindra Bank,2124257
+MRCH00033,Merchant_033,Electronics,Mumbai,2026-01-15,Medium,T+1,Active,HDFC Bank,1758151
+MRCH00034,Merchant_034,Fashion,Hyderabad,2023-06-06,Low,T+1,Active,ICICI Bank,893499
+MRCH00035,Merchant_035,Healthcare,Pune,2023-01-14,Low,T+1,Active,HDFC Bank,1122955
+MRCH00036,Merchant_036,Education,Delhi,2024-10-11,Low,T+1,Active,Axis Bank,490245
+MRCH00037,Merchant_037,Travel,Kolkata,2026-04-24,Low,T+1,Under Review,Axis Bank,1014893
+MRCH00038,Merchant_038,Utilities,Coimbatore,2023-06-16,Low,T+1,Active,Kotak Mahindra Bank,895077
+MRCH00039,Merchant_039,Beauty,Ahmedabad,2026-03-16,Low,T+1,Active,HDFC Bank,34679
+MRCH00040,Merchant_040,Home & Living,Jaipur,2024-06-16,Low,T+1,Active,Kotak Mahindra Bank,1827603
+MRCH00041,Merchant_041,Grocery,Chennai,2025-04-30,Low,T+1,Active,SBI,559788
+MRCH00042,Merchant_042,Food & Beverage,Bengaluru,2024-11-22,Medium,T+1,Active,Axis Bank,1233471
+MRCH00043,Merchant_043,Electronics,Mumbai,2025-11-22,Low,T+0,Active,Axis Bank,1511505
+MRCH00044,Merchant_044,Fashion,Hyderabad,2025-08-09,Low,T+0,Active,Axis Bank,1924217
+MRCH00045,Merchant_045,Healthcare,Pune,2025-05-15,Low,T+1,Active,HDFC Bank,1169683
+MRCH00046,Merchant_046,Education,Delhi,2023-04-21,Low,T+1,Active,Axis Bank,897723
+MRCH00047,Merchant_047,Travel,Kolkata,2023-12-07,Low,T+1,Active,ICICI Bank,2102408
+MRCH00048,Merchant_048,Utilities,Coimbatore,2023-05-27,Medium,T+1,Active,SBI,1538692
+MRCH00049,Merchant_049,Beauty,Ahmedabad,2024-12-24,Low,T+1,Active,HDFC Bank,2178640
+MRCH00050,Merchant_050,Home & Living,Jaipur,2023-06-18,Low,T+0,Active,HDFC Bank,1062795
+MRCH00051,Merchant_051,Grocery,Chennai,2023-03-06,Medium,T+0,Active,SBI,762737
+MRCH00052,Merchant_052,Food & Beverage,Bengaluru,2025-04-11,High,T+1,Active,SBI,169092
+MRCH00053,Merchant_053,Electronics,Mumbai,2024-01-01,High,T+0,Active,ICICI Bank,1714944
+MRCH00054,Merchant_054,Fashion,Hyderabad,2025-01-28,Low,T+0,Active,ICICI Bank,887143
+MRCH00055,Merchant_055,Healthcare,Pune,2023-03-01,Low,T+1,Active,SBI,2496964
+MRCH00056,Merchant_056,Education,Delhi,2025-02-07,Low,T+0,Active,Axis Bank,463326
+MRCH00057,Merchant_057,Travel,Kolkata,2023-01-24,Medium,T+1,Active,Kotak Mahindra Bank,2302767
+MRCH00058,Merchant_058,Utilities,Coimbatore,2023-03-09,Low,T+1,Active,ICICI Bank,2211231
+MRCH00059,Merchant_059,Beauty,Ahmedabad,2025-11-13,Medium,T+1,Active,Axis Bank,206191
+MRCH00060,Merchant_060,Home & Living,Jaipur,2023-10-13,Low,T+1,Active,Kotak Mahindra Bank,378036
+MRCH00061,Merchant_061,Grocery,Chennai,2023-04-28,Medium,T+0,Active,Axis Bank,1484091
+MRCH00062,Merchant_062,Food & Beverage,Bengaluru,2025-02-02,Medium,T+1,Active,Kotak Mahindra Bank,1138820
+MRCH00063,Merchant_063,Electronics,Mumbai,2024-06-02,Medium,T+1,Active,SBI,2428296
+MRCH00064,Merchant_064,Fashion,Hyderabad,2025-01-14,High,T+1,Active,ICICI Bank,207205
+MRCH00065,Merchant_065,Healthcare,Pune,2025-10-15,Medium,T+1,Active,Axis Bank,2290944
+MRCH00066,Merchant_066,Education,Delhi,2023-10-13,Low,T+0,Active,ICICI Bank,93545
+MRCH00067,Merchant_067,Travel,Kolkata,2025-01-01,Medium,T+0,Active,Kotak Mahindra Bank,1472318
+MRCH00068,Merchant_068,Utilities,Coimbatore,2025-10-20,Low,T+0,Active,SBI,1344511
+MRCH00069,Merchant_069,Beauty,Ahmedabad,2024-11-04,Low,T+1,Active,SBI,806772
+MRCH00070,Merchant_070,Home & Living,Jaipur,2024-08-27,Low,T+1,Active,Kotak Mahindra Bank,1989947
+MRCH00071,Merchant_071,Grocery,Chennai,2023-09-20,Low,T+1,Active,Axis Bank,220850
+MRCH00072,Merchant_072,Food & Beverage,Bengaluru,2024-02-15,Low,T+1,Active,Kotak Mahindra Bank,1691948
+MRCH00073,Merchant_073,Electronics,Mumbai,2025-08-26,High,T+0,Active,Kotak Mahindra Bank,696625
+MRCH00074,Merchant_074,Fashion,Hyderabad,2023-03-01,Low,T+1,Active,Kotak Mahindra Bank,2346224
+MRCH00075,Merchant_075,Healthcare,Pune,2024-04-09,Low,T+0,Active,Axis Bank,2325943
+MRCH00076,Merchant_076,Education,Delhi,2024-07-30,Low,T+1,Active,Kotak Mahindra Bank,459504
+MRCH00077,Merchant_077,Travel,Kolkata,2025-03-02,Low,T+1,Active,Kotak Mahindra Bank,1640267
+MRCH00078,Merchant_078,Utilities,Coimbatore,2023-11-27,Low,T+1,Active,Kotak Mahindra Bank,512971
+MRCH00079,Merchant_079,Beauty,Ahmedabad,2023-04-30,Low,T+0,Active,SBI,1530586
+MRCH00080,Merchant_080,Home & Living,Jaipur,2025-12-05,Medium,T+1,Active,ICICI Bank,429456
+MRCH00081,Merchant_081,Grocery,Chennai,2023-07-02,Low,T+0,Under Review,Axis Bank,2366648
+MRCH00082,Merchant_082,Food & Beverage,Bengaluru,2025-01-27,Low,T+1,Active,ICICI Bank,878407
+MRCH00083,Merchant_083,Electronics,Mumbai,2025-11-08,Low,T+0,Active,ICICI Bank,2408987
+MRCH00084,Merchant_084,Fashion,Hyderabad,2025-01-30,Low,T+1,Active,SBI,1127545
+MRCH00085,Merchant_085,Healthcare,Pune,2025-06-03,Low,T+0,Active,Kotak Mahindra Bank,1227767
+MRCH00086,Merchant_086,Education,Delhi,2026-05-13,Low,T+1,Under Review,HDFC Bank,2303895
+MRCH00087,Merchant_087,Travel,Kolkata,2025-07-25,Low,T+1,Active,Kotak Mahindra Bank,791396
+MRCH00088,Merchant_088,Utilities,Coimbatore,2023-12-17,High,T+1,Active,HDFC Bank,2298075
+MRCH00089,Merchant_089,Beauty,Ahmedabad,2025-05-10,Low,T+1,Under Review,HDFC Bank,291443
+MRCH00090,Merchant_090,Home & Living,Jaipur,2023-06-01,Medium,T+0,Active,HDFC Bank,406921
+MRCH00091,Merchant_091,Grocery,Chennai,2024-09-02,Low,T+1,Active,ICICI Bank,597886
+MRCH00092,Merchant_092,Food & Beverage,Bengaluru,2025-06-22,Low,T+0,Active,Axis Bank,1376449
+MRCH00093,Merchant_093,Electronics,Mumbai,2024-08-22,Low,T+0,Active,ICICI Bank,866011
+MRCH00094,Merchant_094,Fashion,Hyderabad,2026-04-07,Low,T+0,Active,HDFC Bank,1405089
+MRCH00095,Merchant_095,Healthcare,Pune,2025-07-21,Low,T+1,Active,ICICI Bank,1160731
+MRCH00096,Merchant_096,Education,Delhi,2023-11-08,Low,T+0,Active,HDFC Bank,922787
+MRCH00097,Merchant_097,Travel,Kolkata,2026-03-25,Low,T+0,Active,Kotak Mahindra Bank,1245099
+MRCH00098,Merchant_098,Utilities,Coimbatore,2025-11-29,Low,T+0,Active,SBI,709847
+MRCH00099,Merchant_099,Beauty,Ahmedabad,2024-12-18,Low,T+1,Under Review,ICICI Bank,1263705
+MRCH00100,Merchant_100,Home & Living,Jaipur,2023-06-04,Low,T+1,Under Review,Kotak Mahindra Bank,2357773
+MRCH00101,Merchant_101,Grocery,Chennai,2025-07-20,Medium,T+0,Active,Axis Bank,1250296
+MRCH00102,Merchant_102,Food & Beverage,Bengaluru,2025-02-27,Low,T+0,Active,SBI,26067
+MRCH00103,Merchant_103,Electronics,Mumbai,2024-06-02,Low,T+1,Active,SBI,2152528
+MRCH00104,Merchant_104,Fashion,Hyderabad,2023-02-27,High,T+1,Active,SBI,2103658
+MRCH00105,Merchant_105,Healthcare,Pune,2025-06-19,Low,T+0,Active,Axis Bank,317316
+MRCH00106,Merchant_106,Education,Delhi,2024-03-23,Low,T+1,Active,ICICI Bank,478622
+MRCH00107,Merchant_107,Travel,Kolkata,2023-05-25,High,T+0,Active,HDFC Bank,276784
+MRCH00108,Merchant_108,Utilities,Coimbatore,2023-11-28,Medium,T+1,Active,Axis Bank,1716590
+MRCH00109,Merchant_109,Beauty,Ahmedabad,2023-12-19,High,T+1,Active,ICICI Bank,458099
+MRCH00110,Merchant_110,Home & Living,Jaipur,2026-06-24,Low,T+0,Active,SBI,1989477
+MRCH00111,Merchant_111,Grocery,Chennai,2024-12-23,Low,T+1,Active,Axis Bank,1150124
+MRCH00112,Merchant_112,Food & Beverage,Bengaluru,2024-10-22,Low,T+1,Active,SBI,1235314
+MRCH00113,Merchant_113,Electronics,Mumbai,2026-04-30,Low,T+1,Active,SBI,295399
+MRCH00114,Merchant_114,Fashion,Hyderabad,2024-05-08,Medium,T+0,Active,ICICI Bank,2014973
+MRCH00115,Merchant_115,Healthcare,Pune,2023-03-11,Medium,T+0,Active,HDFC Bank,962567
+MRCH00116,Merchant_116,Education,Delhi,2023-12-24,Medium,T+0,Active,Axis Bank,2079597
+MRCH00117,Merchant_117,Travel,Kolkata,2025-02-16,Low,T+1,Active,HDFC Bank,1083063
+MRCH00118,Merchant_118,Utilities,Coimbatore,2026-01-30,Low,T+1,Active,HDFC Bank,1682065
+MRCH00119,Merchant_119,Beauty,Ahmedabad,2023-04-29,Medium,T+1,Active,SBI,2011542
+MRCH00120,Merchant_120,Home & Living,Jaipur,2026-05-04,Medium,T+1,Active,SBI,343656
